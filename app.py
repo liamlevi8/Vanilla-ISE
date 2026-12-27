@@ -488,6 +488,10 @@ def login():
             print("Failed login")
             return render_template("login.html")
 
+@app.route("/upgradePCs", methods=["GET"])
+def upgrade():
+    return render_template("upgradePCs.html")
+
 
 # Main Function
 if __name__ == "__main__":

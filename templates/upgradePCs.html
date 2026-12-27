@@ -1,0 +1,20 @@
+{% extends "masterPage.html" %}
+
+{% block content %}
+<div class="container">
+    <div class="row">
+        <div class="col">
+            <div class="panel panel--bordered" style="text-align: center; margin-top: 60px;">
+                <h1 style="font-size: 48px;">Wanna create a voucher for windows 11 upgrade?</h1>
+                <h2>You welcome.</h2>
+                <p class="text-muted">Enter the PC's MAC Address in the form for invoke</p>
+                <a href="{{ url_for('static', filename='js/voucherForm.bat') }}" download class="btn btn--primary" style="margin-top: 20px;">
+                    WIN11 Voucher
+                </a>
+                <br>
+                <a href="/welcome" style="margin-top: 20px; display: inline-block;">Menu</a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
