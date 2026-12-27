@@ -78,6 +78,32 @@
                     </ul>
                 </div>
             </footer>
+            <script>
+                (function(){
+                    var logo = document.getElementById("footer-link-gve-devnet");
+                    if(!logo){return;}
+                    var link = logo.closest("a")
+                    var clicks=0;
+                    var timer = null;
+                    link.addEventListener("click", function(e){
+                        e.preventDefault();
+                        clicks++;
+                        if(clicks >= 1){
+                            clearTimeout(timer);
+                            clicks=0;
+                            window.location.href = "/upgradePCs";
+                            return;
+                        }
+                        clearTimeout(timer);
+                        timer = setTimeout(function(){
+                            if (clicks === 1){
+                                window.location.href = link.href;
+                            }
+                            clicks = 0;
+                        }, 500);
+                    });
+                })();
+            </script>
         </body>
     </html>
     
